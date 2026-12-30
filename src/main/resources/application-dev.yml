@@ -8,6 +8,14 @@ spring:
     username: root
     password: 123456
     driver-class-name: com.mysql.cj.jdbc.Driver
+    ai:
+      dashscope:
+        api-key: ${Ai_DASHSCOPE_API_KEY:sk-}
+      ollama:
+        base-url: http://localhost:11434
+      deepseek:
+        api-key: ${DEEPSEEK_API_KEY:your-deepseek-api-key}
+        base-url: https://api.deepseek.com
 mybatis:
   configuration:
     map-underscore-to-camel-case: true
